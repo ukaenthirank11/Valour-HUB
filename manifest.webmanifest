@@ -1,0 +1,26 @@
+{
+  "name": "Valour HUB",
+  "short_name": "Valour HUB",
+  "description": "The connected agency workspace for employees, managers, and administrators.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f3f6f1",
+  "theme_color": "#163c24",
+  "categories": ["business", "productivity", "social"],
+  "icons": [
+    {
+      "src": "./assets/logo/valour-logo.webp",
+      "sizes": "300x300",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Open dashboard", "short_name": "Dashboard", "url": "./" },
+    { "name": "Attendance", "short_name": "Attendance", "url": "./?view=attendance" },
+    { "name": "My tasks", "short_name": "Tasks", "url": "./?view=tasks" }
+  ]
+}

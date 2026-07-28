@@ -1,0 +1,68 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no, maximum-scale=1">
+  <meta name="theme-color" content="#163c24">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Permissions-Policy" content="geolocation=(self), camera=(self), microphone=(), payment=(), usb=()">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; base-uri 'self'; object-src 'none'; img-src 'self' data: blob: file: https:; connect-src 'self' file: ws://127.0.0.1:* ws://localhost:* https://hjotyyhohhroxsdkfryf.supabase.co wss://hjotyyhohhroxsdkfryf.supabase.co; style-src 'self' file: 'unsafe-inline'; script-src 'self' file:; font-src 'self' data: file:">
+  <meta name="description" content="Valour HUB - the complete agency workspace for employees, managers, and administrators.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Valour HUB">
+  <link rel="manifest" href="./manifest.webmanifest?v=20260728b">
+  <link rel="icon" href="./assets/logo/valour-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/logo/valour-icon.png">
+  <link rel="stylesheet" href="./styles-hub.latest.css?v=20260728b">
+  <title>Valour HUB</title>
+</head>
+<body>
+  <main class="phone-frame" id="phoneFrame">
+    <div id="app" aria-live="polite">
+      <section class="login-shell">
+        <div class="login-brand">
+          <img class="login-logo" src="./assets/logo/valour-icon.png" alt="Valour logo">
+          <h1>Valour <span>HUB</span></h1>
+          <p>Workspace</p>
+        </div>
+        <form class="login-panel" data-form="login" data-login-panel>
+          <h2>Sign in</h2>
+          <p>Email or employee ID.</p>
+          <label class="field">
+            <span>Email / Employee ID</span>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20.2a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              <input class="input has-icon" id="loginUsername" name="username" autocomplete="username" required placeholder="Email or employee ID">
+            </div>
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <div class="input-wrap password-wrap">
+              <span class="input-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              <input class="input has-icon" id="loginPassword" name="password" type="password" autocomplete="current-password" required placeholder="Password">
+              <button class="password-toggle" type="button" data-action="toggle-password" aria-label="Show password"><svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M2.5 12S6 6.5 12 6.5 21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+            </div>
+          </label>
+          <div class="login-options">
+            <label class="check-line"><input name="remember" type="checkbox" checked> Remember me</label>
+            <button class="text-link" type="button" data-action="forgot-password">Forgot password?</button>
+          </div>
+          <button class="btn accent full" type="button" data-action="login-submit">Enter</button>
+        </form>
+        <p class="login-foot">Location is used only at check-in.</p>
+      </section>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <noscript>
+    <div class="noscript-card">Valour HUB needs JavaScript enabled to run.</div>
+  </noscript>
+  <script src="./config.js?v=20260728b" defer></script>
+  <script src="./login-bridge.js?v=20260728b" defer></script>
+  <script src="./vendor/supabase-2.110.8.min.js" defer></script>
+  <script src="./app-hub.latest.js?v=20260728b" defer></script>
+</body>
+</html>
